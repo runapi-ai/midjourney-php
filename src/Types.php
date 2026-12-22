@@ -11,7 +11,7 @@ final class Types
      *
      * @var list<string>
      */
-    public const TEXT_TO_IMAGE_MODELS = ['midjourney-v8.1'];
+    public const TEXT_TO_IMAGE_MODELS = ['midjourney-v8.1', 'midjourney-v8.2'];
 
     /**
      * Allowed model slugs for image to video requests.

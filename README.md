@@ -31,7 +31,7 @@ use RunApi\Midjourney\MidjourneyClient;
 $client = new MidjourneyClient(); // reads RUNAPI_API_KEY
 
 $task = $client->textToImage->create([
-    'model' => 'midjourney-v8.1',
+    'model' => 'midjourney-v8.2',
     'enable_prompt_translation' => true,
     'include_split_images' => true,
     'prompt' => 'A precise product render on white marble',
@@ -40,7 +40,7 @@ $task = $client->textToImage->create([
 $status = $client->textToImage->get($task->id);
 
 $result = $client->textToImage->run([
-    'model' => 'midjourney-v8.1',
+    'model' => 'midjourney-v8.2',
     'enable_prompt_translation' => true,
     'include_split_images' => true,
     'prompt' => 'A serene mountain lake at dawn',
@@ -75,6 +75,7 @@ or your secret manager; never commit API keys or callback secrets.
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/midjourney/text-to-image
 - Pricing and rate limits: https://runapi.ai/models/midjourney/v8.1
+- Pricing and rate limits: https://runapi.ai/models/midjourney/v8.2
 - Full catalog: https://runapi.ai/models
 - GitHub repository: https://github.com/runapi-ai/midjourney-php
 - Multi-language SDK repository: https://github.com/runapi-ai/midjourney-sdk

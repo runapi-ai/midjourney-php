@@ -47,7 +47,7 @@ final class MidjourneyClientTest extends TestCase
         $client = new MidjourneyClient(new ClientOptions(apiKey: 'k', httpClient: $transport, maxRetries: 0));
 
         $task = $client->textToImage->create([
-            'model' => 'midjourney-v8.1',
+            'model' => 'midjourney-v8.2',
             'enable_prompt_translation' => true,
             'include_split_images' => true,
             'prompt' => 'A product render',
@@ -58,7 +58,7 @@ final class MidjourneyClientTest extends TestCase
 
         self::assertSame('task_1', $task->id);
         self::assertSame('/api/v1/midjourney/text_to_image', $transport->requests[0]->getUri()->getPath());
-        self::assertSame('midjourney-v8.1', $body['model']);
+        self::assertSame('midjourney-v8.2', $body['model']);
         self::assertArrayNotHasKey('callback_url', $body);
         self::assertArrayNotHasKey('seed', $body);
     }
